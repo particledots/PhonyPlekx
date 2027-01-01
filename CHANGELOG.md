@@ -2,6 +2,8 @@
 
 ## 0.1.0 — milestone 1 of 1
 
+- Tested in Logic by Bryn on 2026-12-31, commit 2c01f21, Actions run 53071296316, all in one round: works. Apple Silicon
+  ("M4/5"): all eight test steps, no issues. Intel Mac: no overload messages, no problem reported.
 - First build. AU (`aufx` / `Phpx` / `Pdot`) and VST3, universal binary (Apple Silicon and Intel), macOS 11 or newer, ad-hoc
   signed. In Logic: Audio Units > particledots > Phony Plekx.
 - The network: eight feedback paths a side, from a fully tangled reverb to a multi-tap echo with Plexus, without a break or a

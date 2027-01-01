@@ -8,7 +8,7 @@ were used only to understand what the controls do. It is not meant to sound iden
 In Logic: **Audio Units > particledots > Phony Plekx** (an audio effect: put it in an Audio FX slot, mono, mono to stereo, or
 stereo).
 
-Status: **0.1.0 (milestone 1 of 1) built, not yet tested in Logic.**
+Status: **finished. 0.1.0 (milestone 1 of 1) tested in Logic on Apple Silicon and Intel on 2026-12-31: works.**
 
 ## Installing
 
@@ -140,4 +140,12 @@ Fonts: Space Grotesk and Marcellus (SIL Open Font License, licences in `plugin/F
 
 ## Test results
 
-None yet: 0.1.0 is waiting for its test in Logic.
+**Milestone 1 (0.1.0), 2026-12-31: works.** Tested by Bryn in one round ("All sounds wonderful"), commit 2c01f21, Actions run
+53071296316 (all jobs green; auval passed as Apple Silicon and as Intel code; pluginval strictness 5 passed for AU and VST3).
+
+- **Apple Silicon** ("M4/5"; the M4 Mac mini runs macOS Tahoe and Logic Pro 11.2.2), all eight steps passed with no issues:
+  installing and first load; Plexus and Size swept from end to end; Color from end to end; Endless Wash holding, then dying away
+  with Decay; On the Grid staying on the beat through a tempo change; Dub Send and its steps; all 14 presets; Zoom 75% and 200%,
+  with settings and zoom coming back after saving and reopening the project.
+- **Intel Mac** (macOS 12.7.8, Logic Pro 10.7.8): no overload messages, and no problem reported. Its steps were installing and
+  first load, the Plexus and Size sweeps, Endless Wash, and zoom with saving and reopening.
