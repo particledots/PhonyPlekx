@@ -175,6 +175,7 @@ jobs:
           run_auval "Apple Silicon" auval.log auval
           NAME=$(sed -n 's/^AudioUnit Name: //p' auval.log | head -n 1)
           echo "::notice::NAME: '$NAME'"
+          grep -q "not affiliated)" "${{ steps.find.outputs.au }}/Contents/Info.plist" || { echo "::error::NAME: the description is cut short"; exit 1; }
           grep -q "Phony Plekx" auval.log || { echo "::error::NAME: auval does not read the name Phony Plekx"; exit 1; }
           if arch -x86_64 /usr/bin/true 2>/dev/null; then
             run_auval "Intel" auval-intel.log arch -x86_64 /usr/bin/auval

@@ -13,7 +13,7 @@ juce_add_plugin(PhonyPlekx
     FORMATS                     AU VST3
     PRODUCT_NAME                "PhonyPlekx"
     PLUGIN_NAME                 "Phony Plekx"
-    DESCRIPTION                 "A stereo space between a reverb and a multi-tap echo (inspired by the Make Noise soundhack Plexiphon; not affiliated)"
+    DESCRIPTION                 "A stereo space between a reverb and a multi-tap echo (inspired by the Make Noise soundhack Plexiphon, not affiliated)"
     IS_SYNTH                    FALSE
     NEEDS_MIDI_INPUT            FALSE
     NEEDS_MIDI_OUTPUT           FALSE
