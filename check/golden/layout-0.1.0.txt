@@ -1,0 +1,55 @@
+0 level v1 | Level | range 0.0000..1.0000 step 0.0000 | default 0.7800
+1 mix v1 | Mix | range 0.0000..1.0000 step 0.0000 | default 0.4500
+2 couple v1 | Couple | range 0.0000..1.0000 step 0.0000 | default 0.6000
+3 plexus v1 | Plexus | range 0.0000..1.0000 step 0.0000 | default 0.5800
+4 size v1 | Size | range 0.0000..1.0000 step 0.0000 | default 0.6000
+5 diffuse v1 | Diffuse | range 0.0000..1.0000 step 0.0000 | default 0.3400
+6 decay v1 | Decay | range 0.0000..1.0000 step 0.0000 | default 0.5200
+7 color v1 | Color | range 0.0000..1.0000 step 0.0000 | default 0.5400
+8 out v1 | Out | range 0.0000..1.0000 step 0.0000 | default 0.7200
+9 sizeSync v1 | Size Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+10 skewMode v1 | Skew | range 0.0000..2.0000 step 1.0000 | default 1.0000 | choices Off;Opposite;Together
+11 skewPlexus v1 | Skew Plexus | range -0.5000..0.5000 step 0.0000 | default 0.0000
+12 skewSize v1 | Skew Size | range -0.5000..0.5000 step 0.0000 | default 0.0500
+13 skewColor v1 | Skew Color | range -0.5000..0.5000 step 0.0000 | default 0.0000
+14 send v1 | Send | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+15 sendPattern v1 | Send Pattern | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+16 sendLength v1 | Send Step Length | range 0.0000..5.0000 step 1.0000 | default 3.0000 | choices 1/4;1/8;1/8 T;1/16;1/16 T;1/32
+17 step1 v1 | Send Step 1 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+18 step2 v1 | Send Step 2 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+19 step3 v1 | Send Step 3 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+20 step4 v1 | Send Step 4 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+21 step5 v1 | Send Step 5 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+22 step6 v1 | Send Step 6 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+23 step7 v1 | Send Step 7 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+24 step8 v1 | Send Step 8 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+25 step9 v1 | Send Step 9 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+26 step10 v1 | Send Step 10 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+27 step11 v1 | Send Step 11 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+28 step12 v1 | Send Step 12 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+29 step13 v1 | Send Step 13 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+30 step14 v1 | Send Step 14 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+31 step15 v1 | Send Step 15 | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+32 step16 v1 | Send Step 16 | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+33 lfo1Rate v1 | LFO 1 Rate | range 0.0000..1.0000 step 0.0000 | default 0.2357
+34 lfo1Shape v1 | LFO 1 Shape | range 0.0000..6.0000 step 1.0000 | default 0.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+35 lfo1Sync v1 | LFO 1 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+36 lfo2Rate v1 | LFO 2 Rate | range 0.0000..1.0000 step 0.0000 | default 0.2813
+37 lfo2Shape v1 | LFO 2 Shape | range 0.0000..6.0000 step 1.0000 | default 6.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+38 lfo2Sync v1 | LFO 2 Sync | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+39 followGain v1 | Follower Gain | range 0.0000..1.0000 step 0.0000 | default 0.5000
+40 followSpeed v1 | Follower Speed | range 0.0000..1.0000 step 0.0000 | default 0.4824
+41 plexusSource v1 | Plexus Move Source | range 0.0000..3.0000 step 1.0000 | default 1.0000 | choices Off;LFO 1;LFO 2;Follower
+42 plexusMove v1 | Plexus Move | range -1.0000..1.0000 step 0.0000 | default 0.0800
+43 sizeSource v1 | Size Move Source | range 0.0000..3.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower
+44 sizeMove v1 | Size Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
+45 diffuseSource v1 | Diffuse Move Source | range 0.0000..3.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower
+46 diffuseMove v1 | Diffuse Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
+47 decaySource v1 | Decay Move Source | range 0.0000..3.0000 step 1.0000 | default 3.0000 | choices Off;LFO 1;LFO 2;Follower
+48 decayMove v1 | Decay Move | range -1.0000..1.0000 step 0.0000 | default -0.0800
+49 colorSource v1 | Color Move Source | range 0.0000..3.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower
+50 colorMove v1 | Color Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
+51 coupleSource v1 | Couple Move Source | range 0.0000..3.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower
+52 coupleMove v1 | Couple Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
+53 mixSource v1 | Mix Move Source | range 0.0000..3.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower
+54 mixMove v1 | Mix Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
